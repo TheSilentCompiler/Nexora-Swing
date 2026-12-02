@@ -96,3 +96,19 @@ You should run the full Swing + MySQL manual test on your Windows computer **bef
 Click **Create account** on the login screen to open a **separate Register screen**, enter a valid student email, a password of 8+ characters, and its confirmation. Once registered, return to **Sign in**. The database contains **no preinstalled demo users or passwords**.
 
 For a quick demo after registering, open `database/03_optional_demo_for_registered_account.sql` in MySQL Workbench. Change `@demo_email` to your registered account email, execute it, and sign in again. The script adds clearly labeled demo academic records, tasks, attendance, a habit, a notification, a quiz and an exam, without changing the old `nexora` database. It is optional; your own manually created data works equally well.
+
+Team Project:
+Frontend + Integration
+   Name: Muhammad Bilal(Team Leader)
+   CMS: 023-25-0026
+   Email: bilalsoomro.bscsf25@iba-suk.edu.pk
+
+Backened
+   Name: Yasir Hussain
+   CMS: 023-25-0127
+   Email: yasirhussain.bscsf25@gmail.com
+
+Database
+   Name: Faqeer Bilal Ahmed 
+   CMS: 023-25-0030
+   Email: faqeerbilal.bscsf25@gmail.com
